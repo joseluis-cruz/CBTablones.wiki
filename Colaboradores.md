@@ -12,4 +12,4 @@
 <li>Pedro</li>
 </ul>
 
-<h5><strong>Jefe de proyecto: </strong></h5><i>Jose Luis Cruz</i>
+<p><strong>Jefe de proyecto: </strong><i>Jose Luis Cruz</i></p>
