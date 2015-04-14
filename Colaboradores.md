@@ -1,11 +1,13 @@
-Welcome to the CBTablones wiki!
+<h1>Welcome to the CBTablones wiki!</h1>
 
-Listado de colaboradores:
+<h3>Listado de colaboradores:</h3>
 
--oscquiles
--Andrew
--Dexter
--Julio
--Joserra
--Adri
--Pedro
+<ul>
+<li>oscquiles</li>
+<li>Andrew</li>
+<li>Dexter</li>
+<li>Julio</li>
+<li>Joserra</li>
+<li>Adri</li>
+<li>Pedro</li>
+</ul>
