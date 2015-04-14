@@ -1,6 +1,7 @@
 <h1>Welcome to the CBTablones wiki!</h1>
 
 <h3>Listado de colaboradores:</h3>
+<hr />
 
 <ul>
 <li>oscquiles</li>
